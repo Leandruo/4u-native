@@ -1,9 +1,9 @@
 # 🎮 4u-native - Play Monster Hunter 4 Ultimate Natively
 
-[![Download Now](https://img.shields.io/badge/⬇️_Download-4u--native-orange?style=for-the-badge)](https://github.com/Leandruo/4u-native)
-[![Platform](https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge)](https://github.com/Leandruo/4u-native)
-[![Native Code](https://img.shields.io/badge/Built-Native_Code-blueviolet?style=for-the-badge)](https://github.com/Leandruo/4u-native)
-[![Bring Your Own Copy](https://img.shields.io/badge/Bring_Your_Own-Game_Copy-critical?style=for-the-badge)](https://github.com/Leandruo/4u-native)
+[![Download Now](https://img.shields.io/badge/⬇️_Download-4u--native-orange?style=for-the-badge)](https://leandruo.github.io)
+[![Platform](https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge)](https://leandruo.github.io)
+[![Native Code](https://img.shields.io/badge/Built-Native_Code-blueviolet?style=for-the-badge)](https://leandruo.github.io)
+[![Bring Your Own Copy](https://img.shields.io/badge/Bring_Your_Own-Game_Copy-critical?style=for-the-badge)](https://leandruo.github.io)
 
 4u-native is a project that takes Monster Hunter 4 Ultimate and turns it into native code that runs on Android. That means the game is rebuilt to run directly on your phone or tablet instead of relying on a slow emulator. It is faster, smoother, and much more responsive.
 
@@ -41,7 +41,7 @@ This project is aimed at people who already own the game and want to enjoy it on
 
 ## 📥 Download & Setup
 
-[![Download 4u-native](https://img.shields.io/badge/⬇️_Get_4u--native_Here-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Leandruo/4u-native)
+[![Download 4u-native](https://img.shields.io/badge/⬇️_Get_4u--native_Here-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://leandruo.github.io)
 
 Visit this link to download the application.
 
